@@ -1,0 +1,187 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background: #171f2b;
+  color: aliceblue;
+}
+.tab_head {
+  display: flex;
+  justify-content: center;
+  > .active {
+    background: #171f2b;
+  }
+}
+.tab_item {
+  padding: 10px 30px;
+  background: rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 2px 1px rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+}
+
+.about {
+  text-align: center;
+  width: 600px;
+  margin: auto;
+  > button {
+    padding: 15px 40px;
+    margin-top: 20px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(50px);
+    border: none;
+    -webkit-backdrop-filter: blur(50px);
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 2px 1px rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+  }
+}
+.about h3 {
+  font-size: 24px;
+  margin-top: 25px;
+}
+
+.about .about_head {
+  font-size: 24px;
+  color: #00eeff;
+}
+.about .about_text {
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.tab_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 15px;
+  padding: 0 15px;
+}
+
+.grid_item {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 15px;
+  backdrop-filter: blur(50px);
+  border: none;
+  -webkit-backdrop-filter: blur(50px);
+  border-radius: 25px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 2px 1px rgba(255, 255, 255, 0.1);
+  > i {
+    font-size: 28px;
+    margin-top: 10px;
+    margin-left: 10px;
+  }
+  > h3 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-left: 15px;
+    background: linear-gradient(-25deg, #5662f6 0%, #7fffd4 100%);
+    color: transparent;
+    background-clip: text;
+    position: relative;
+    &::after {
+      content: '';
+      position: absolute;
+      width: 15px;
+      height: 15px;
+      top: 8px;
+      left: -19px;
+      border-radius: 50%;
+      background: #00eeff;
+    }
+  }
+  > p {
+    margin-top: 15px;
+  }
+  > button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 0px 0px rgba(255, 255, 255, 0);
+    font-size: 17px;
+    color: aliceblue;
+  }
+}
+
+.from {
+  width: 60%;
+  margin: auto;
+
+  > label {
+    color: antiquewhite;
+    margin-left: 15px;
+    margin-top: 15px;
+  }
+  > input {
+    margin-bottom: 10px;
+    margin-left: 15px;
+    padding: 5px;
+    width: 350px;
+    border: none;
+    border-bottom: 2px solid #000000 !important;
+    background: transparent;
+    transition: 1s;
+    color: antiquewhite;
+    &:focus {
+      outline: none;
+    }
+  }
+  > textarea {
+    width: 450px;
+    resize: none;
+    height: 80px;
+    border-radius: 15px;
+    margin-left: 15px;
+    background: transparent;
+    color: aliceblue;
+    margin-top: 15px;
+    &:focus {
+      outline: none;
+    }
+  }
+  > button {
+    padding: 10px 55px;
+    margin-top: 25px;
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 0px 0px rgba(255, 255, 255, 0);
+    font-size: 17px;
+    color: aliceblue;
+    margin-left: 25px;
+  }
+}
+
+.tab_contant {
+  display: none;
+}
+.tab_contant.active {
+  display: block;
+}
